@@ -450,7 +450,7 @@
 
     <div class="layout-root">
 
-        <!-- ── DERECHA: Preview + Settings (fijos) ── -->
+        <!-- ── RIGHT: Preview + Settings (fixed) ── -->
         <div class="panel-right">
 
             <Card ref="preview" class="w-full">
@@ -503,7 +503,7 @@
 
         </div>
 
-        <!-- ── IZQUIERDA: Configuración (scrollable) ── -->
+        <!-- ── LEFT: Configuration (scrollable) ── -->
         <div class="panel-left">
             <Card>
                     <template #title>
